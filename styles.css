@@ -8,5 +8,20 @@
 .profile-portrait figcaption{margin:0;display:flex;align-items:center;gap:9px;padding:13px 17px;border-top:1px solid #30465a;color:#c4d4df;font-size:13px}
 @media(max-width:700px){.profile-portrait{margin:0 auto;width:min(100%,350px)}}
 
-.brand-avatar{overflow:hidden;flex:none;background:#23262b;border-color:#39695f;border-radius:10px}
-.brand-avatar img{display:block;position:absolute;left:50%;top:-16px;transform:translateX(-50%);width:200%;height:auto;max-width:none}
+.brand-avatar {
+    width: 43px;
+    height: 43px;
+    overflow: hidden;
+    flex: none;
+    background: #23262b;
+    border-color: #39695f;
+    border-radius: 10px;
+}
+
+.brand-avatar img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+}
